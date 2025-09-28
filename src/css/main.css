@@ -1,0 +1,531 @@
+/**
+ * Main Stylesheet
+ * 
+ * 主题主样式文件
+ * 使用 TailwindCSS 作为基础，只添加必要的自定义样式
+ * 只包含实际使用的 TailwindCSS 类
+ *
+ * @package Baurey
+ * @since 1.0.0
+ */
+
+/* ==========================================================================
+   TailwindCSS 基础样式
+   ========================================================================== */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ==========================================================================
+   自定义组件 - 只包含实际使用的样式
+   ========================================================================== */
+@layer components {
+    /* 按钮组件 */
+    .btn-primary {
+        @apply bg-baurey-primary text-baurey-text px-6 py-3 rounded-lg font-medium hover:bg-baurey-secondary hover:text-white transition-all duration-300 transform hover:-translate-y-0.5 hover:shadow-lg;
+    }
+    
+    .btn-secondary {
+        @apply bg-baurey-secondary text-white px-6 py-3 rounded-lg font-medium hover:bg-baurey-primary hover:text-baurey-text transition-all duration-300 transform hover:-translate-y-0.5 hover:shadow-lg;
+    }
+    
+    /* 卡片组件 */
+    .card {
+        @apply bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-shadow duration-300;
+    }
+    
+    .product-card {
+        @apply bg-white rounded-lg shadow-md overflow-hidden hover:shadow-lg transition-all duration-300 hover:-translate-y-1;
+    }
+    
+    /* 输入框组件 */
+    .input-field {
+        @apply w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-amber-200 focus:border-transparent outline-none transition-all duration-200;
+    }
+    
+    .search-field {
+        @apply w-full px-4 py-2 pr-10 border border-gray-300 rounded-full focus:ring-2 focus:ring-amber-200 focus:border-transparent outline-none transition-all duration-200;
+    }
+    
+    /* 产品标签 */
+    .baurey-badge {
+        @apply inline-block px-2 py-1 text-xs font-semibold rounded uppercase;
+    }
+    
+    .baurey-badge-sale {
+        @apply bg-red-500 text-white;
+    }
+    
+    .baurey-badge-new {
+        @apply bg-green-700 text-white;
+    }
+    
+    .baurey-badge-out-of-stock {
+        @apply bg-gray-500 text-white;
+    }
+    
+    /* 产品评分 */
+    .baurey-product-rating {
+        @apply text-yellow-400;
+    }
+    
+    /* 面包屑导航 */
+    .baurey-breadcrumb ol {
+        @apply flex items-center space-x-2 text-sm text-gray-600;
+    }
+    
+    .baurey-breadcrumb a {
+        @apply hover:text-gray-900 transition-colors duration-200;
+    }
+    
+    /* 文章元信息 */
+    .baurey-post-meta {
+        @apply text-gray-600 text-sm mb-4;
+    }
+    
+    .baurey-post-meta a {
+        @apply hover:text-amber-600 transition-colors duration-200;
+    }
+    
+    /* 阅读更多链接 */
+    .baurey-read-more {
+        @apply text-amber-600 font-medium hover:text-green-700 transition-colors duration-200;
+    }
+    
+    /* 社交分享 */
+    .baurey-social-share {
+        @apply flex space-x-4;
+    }
+    
+    .baurey-share-link {
+        @apply text-gray-400 hover:text-amber-600 transition-colors duration-200;
+    }
+    
+    /* 分页导航 */
+    .baurey-pagination {
+        @apply flex justify-center items-center space-x-2 mt-8;
+    }
+    
+    .baurey-pagination a {
+        @apply px-3 py-2 text-sm font-medium text-gray-500 bg-white border border-gray-300 rounded-md hover:bg-gray-50 hover:text-gray-700 transition-colors duration-200;
+    }
+    
+    .baurey-pagination .current {
+        @apply px-3 py-2 text-sm font-medium text-white bg-amber-200 border border-amber-200 rounded-md;
+    }
+    
+    /* 产品价格 */
+    .baurey-product-price {
+        @apply text-xl font-bold text-amber-600;
+    }
+    
+    /* 添加到购物车按钮 */
+    .baurey-add-to-cart-btn {
+        @apply w-full bg-amber-200 text-gray-900 px-4 py-2 rounded hover:bg-green-700 hover:text-white transition-colors duration-200 font-medium;
+    }
+    
+    /* 产品图片 */
+    .baurey-product-image {
+        @apply w-full h-48 object-cover;
+    }
+    
+    /* 产品标题 */
+    .product-title a {
+        @apply text-gray-900 hover:text-amber-600 transition-colors duration-200;
+    }
+    
+    /* 产品内容 */
+    .product-content {
+        @apply p-4;
+    }
+    
+    /* 产品网格 */
+    .products {
+        @apply grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6;
+    }
+    
+    /* 文章网格 */
+    .posts-grid {
+        @apply grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6;
+    }
+    
+    /* 相关文章网格 */
+    .related-posts .grid {
+        @apply grid grid-cols-1 md:grid-cols-3 gap-6;
+    }
+    
+    /* 页脚网格 */
+    .footer-widgets .grid {
+        @apply grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8;
+    }
+    
+    /* 页脚链接 */
+    .footer-widget a {
+        @apply text-gray-300 hover:text-amber-600 transition-colors duration-200;
+    }
+    
+    /* 社交链接 */
+    .social-links a {
+        @apply inline-block w-10 h-10 bg-gray-700 text-gray-300 rounded-full text-center leading-10 hover:bg-amber-200 hover:text-gray-900 transition-all duration-300 hover:-translate-y-1;
+    }
+    
+    /* 移动端菜单 */
+    .mobile-menu-list {
+        @apply space-y-2;
+    }
+    
+    .mobile-menu-list a {
+        @apply block px-4 py-2 text-gray-700 border-b border-gray-200 hover:bg-gray-50 hover:text-amber-600 transition-colors duration-200;
+    }
+    
+    /* 搜索表单 */
+    .search-form-wrapper {
+        @apply relative;
+    }
+    
+    .search-submit {
+        @apply absolute right-2 top-1/2 transform -translate-y-1/2 text-gray-400 hover:text-amber-600 transition-colors duration-200;
+    }
+    
+    /* 顶部栏 */
+    .top-bar {
+        @apply bg-gray-100 py-2 text-sm text-gray-600;
+    }
+    
+    .top-bar-left {
+        @apply flex items-center space-x-4;
+    }
+    
+    .top-bar-right {
+        @apply flex items-center space-x-4;
+    }
+    
+    /* 主导航 */
+    .main-menu {
+        @apply flex space-x-8 py-4;
+    }
+    
+    .main-menu a {
+        @apply text-gray-700 hover:text-amber-600 transition-colors duration-200 font-medium;
+    }
+    
+    /* 头部操作 */
+    .header-actions {
+        @apply flex items-center space-x-4;
+    }
+    
+    .cart-count {
+        @apply absolute -top-2 -right-2 bg-red-500 text-white text-xs rounded-full h-5 w-5 flex items-center justify-center;
+    }
+    
+    /* 内容区域 */
+    .content-area {
+        @apply max-w-4xl mx-auto;
+    }
+    
+    .woocommerce-wrapper {
+        @apply container mx-auto px-4 py-8;
+    }
+    
+    /* 页面标题 */
+    .page-title {
+        @apply text-4xl font-bold text-gray-900 mb-4;
+    }
+    
+    .post-title {
+        @apply text-xl font-semibold text-gray-900 mb-2;
+    }
+    
+    /* 文章内容 */
+    .post-content {
+        @apply p-6;
+    }
+    
+    .post-excerpt {
+        @apply text-gray-600 mb-4;
+    }
+    
+    .post-thumbnail img {
+        @apply w-full h-48 object-cover;
+    }
+    
+    /* 单篇文章页面 */
+    .baurey-single-post .post-title {
+        @apply text-4xl font-bold text-gray-900 mb-4;
+    }
+    
+    .post-navigation {
+        @apply flex justify-between mt-8 pt-8 border-t border-gray-200;
+    }
+    
+    .nav-previous,
+    .nav-next {
+        @apply flex items-center text-gray-600 hover:text-gray-900;
+    }
+    
+    /* 404 页面 */
+    .error-404 {
+        @apply text-center max-w-2xl mx-auto;
+    }
+    
+    .error-title {
+        @apply text-6xl font-bold text-gray-900 mb-4;
+    }
+    
+    .error-subtitle {
+        @apply text-2xl font-semibold text-gray-700 mb-6;
+    }
+    
+    .error-description {
+        @apply text-lg text-gray-600 mb-8;
+    }
+    
+    .error-actions {
+        @apply space-y-4 sm:space-y-0 sm:space-x-4 sm:flex sm:justify-center;
+    }
+    
+    /* 无文章提示 */
+    .no-posts {
+        @apply text-center py-12;
+    }
+    
+    .no-posts h2 {
+        @apply text-2xl font-semibold text-gray-900 mb-4;
+    }
+    
+    .no-posts p {
+        @apply text-gray-600;
+    }
+    
+    /* 首页样式 */
+    .hero-section {
+        @apply relative min-h-screen flex items-center;
+    }
+    
+    .hero-background {
+        @apply absolute inset-0 z-0;
+    }
+    
+    .hero-image {
+        @apply w-full h-full bg-cover bg-center bg-no-repeat;
+    }
+    
+    .hero-content {
+        @apply relative z-10 container mx-auto px-4;
+    }
+    
+    .hero-title {
+        @apply text-5xl md:text-6xl font-bold text-white mb-6 leading-tight;
+    }
+    
+    .hero-subtitle {
+        @apply text-xl text-white mb-8 leading-relaxed;
+    }
+    
+    .hero-actions {
+        @apply flex flex-col sm:flex-row gap-4;
+    }
+    
+    .hero-image-desc {
+        @apply absolute top-8 right-8 z-10 hidden lg:block;
+    }
+    
+    /* 折扣横幅 */
+    .discount-banner {
+        @apply bg-baurey-secondary text-white py-4;
+    }
+    
+    /* 产品系列 */
+    .signature-collections {
+        @apply py-16 bg-gray-50;
+    }
+    
+    .section-title {
+        @apply text-4xl font-bold text-gray-900 mb-4;
+    }
+    
+    .collections-grid {
+        @apply grid grid-cols-1 md:grid-cols-3 gap-8;
+    }
+    
+    .collection-card {
+        @apply product-card group cursor-pointer;
+    }
+    
+    .collection-image {
+        @apply relative overflow-hidden;
+    }
+    
+    .collection-image img {
+        @apply w-full h-64 object-cover group-hover:scale-105 transition-transform duration-300;
+    }
+    
+    .collection-content {
+        @apply p-6;
+    }
+    
+    .collection-title {
+        @apply text-xl font-semibold text-gray-900 mb-2;
+    }
+    
+    .collection-description {
+        @apply text-gray-600 mb-4;
+    }
+    
+    .collection-price {
+        @apply text-2xl font-bold text-baurey-primary mb-4;
+    }
+    
+    .collection-arrow {
+        @apply text-gray-400 group-hover:text-baurey-primary transition-colors duration-200;
+    }
+    
+    /* 客户评价 */
+    .customer-testimonials {
+        @apply py-16 bg-white;
+    }
+    
+    .testimonials-wrapper {
+        @apply max-w-4xl mx-auto;
+    }
+    
+    .testimonial-card {
+        @apply bg-gray-50 rounded-lg p-8 text-center;
+    }
+    
+    .testimonial-avatar {
+        @apply w-16 h-16 bg-baurey-primary rounded-full flex items-center justify-center mx-auto mb-4;
+    }
+    
+    .testimonial-rating {
+        @apply text-yellow-400 text-xl mb-4;
+    }
+    
+    .testimonial-author {
+        @apply text-lg font-semibold text-gray-900 mb-2;
+    }
+    
+    .testimonial-text {
+        @apply text-gray-600 text-lg leading-relaxed;
+    }
+    
+    .testimonial-dots {
+        @apply flex justify-center mt-8 space-x-2;
+    }
+    
+    .dot {
+        @apply w-3 h-3 rounded-full;
+    }
+    
+    /* 邮件订阅 */
+    .newsletter-section {
+        @apply py-16 bg-gray-900 text-white;
+    }
+    
+    .newsletter-title {
+        @apply text-3xl font-bold mb-4;
+    }
+    
+    .newsletter-description {
+        @apply text-gray-300 mb-8;
+    }
+    
+    .newsletter-form {
+        @apply flex flex-col sm:flex-row gap-4 max-w-md mx-auto;
+    }
+    
+    .newsletter-form input {
+        @apply flex-1 px-4 py-3 rounded-lg text-gray-900 focus:ring-2 focus:ring-baurey-primary focus:outline-none;
+    }
+}
+
+/* ==========================================================================
+   必要的自定义样式 (无法用 TailwindCSS 实现的部分)
+   ========================================================================== */
+
+/* 隐藏元素 */
+.screen-reader-text {
+    position: absolute !important;
+    clip: rect(1px, 1px, 1px, 1px);
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+}
+
+/* 返回顶部按钮 */
+.back-to-top {
+    position: fixed;
+    bottom: 2rem;
+    right: 2rem;
+    z-index: 1000;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s ease;
+}
+
+.back-to-top.visible {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* 移动端菜单切换 */
+.mobile-menu {
+    display: none;
+}
+
+.mobile-menu.active {
+    display: block;
+}
+
+/* 自定义滚动条 */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f5f9;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+}
+
+/* 打印样式 */
+@media print {
+    .site-header,
+    .site-footer,
+    .back-to-top,
+    .mobile-menu-toggle,
+    .search-form,
+    .social-links {
+        display: none !important;
+    }
+    
+    .site-main {
+        margin: 0;
+        padding: 0;
+    }
+    
+    .container {
+        max-width: none;
+        padding: 0;
+    }
+    
+    .card,
+    .product-card {
+        box-shadow: none;
+        border: 1px solid #ccc;
+        margin-bottom: 1rem;
+        break-inside: avoid;
+    }
+    
+    a {
+        color: #000 !important;
+        text-decoration: underline;
+    }
+}

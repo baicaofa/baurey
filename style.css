@@ -1,0 +1,29 @@
+/*
+Theme Name: Baurey
+Description: A high-performance, modular WooCommerce theme for togo chair and rattan chair e-commerce websites. Inspired by WoodMart with a focus on performance, security, and customization.
+Version: 1.0.0
+Author: Baurey Team
+Text Domain: baurey
+Domain Path: /languages
+Requires at least: 5.0
+Tested up to: 6.4
+Requires PHP: 8.0
+License: GPL v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+
+Baurey is a modern WordPress theme designed for furniture e-commerce websites, specifically optimized for togo chair and rattan chair products. Built with performance, security, and WooCommerce integration as core principles.
+
+Features:
+- High-performance modular architecture
+- WooCommerce optimized
+- Mobile-first responsive design
+- TailwindCSS integration
+- Security-first approach
+- Developer-friendly code structure
+*/
+
+/* 
+ * 主题样式文件
+ * 主要样式在 src/css/ 目录中开发
+ * 此文件仅用于主题信息声明
+ */

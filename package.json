@@ -1,0 +1,33 @@
+{
+  "name": "baurey-wordpress-theme",
+  "version": "1.0.0",
+  "description": "A high-performance WooCommerce WordPress theme for furniture e-commerce",
+  "main": "index.js",
+  "scripts": {
+    "build": "npm run build:css",
+    "build:css": "tailwindcss -i ./src/css/main.css -o ./assets/css/main.css --minify",
+    "dev": "npm run build:css",
+    "watch": "tailwindcss -i ./src/css/main.css -o ./assets/css/main.css --watch",
+    "build:prod": "tailwindcss -i ./src/css/main.css -o ./assets/css/main.css --minify --content './**/*.php'"
+  },
+  "keywords": [
+    "wordpress",
+    "theme",
+    "woocommerce",
+    "furniture",
+    "ecommerce",
+    "tailwindcss"
+  ],
+  "author": "Baurey Team",
+  "license": "GPL-2.0-or-later",
+  "devDependencies": {
+    "autoprefixer": "^10.4.14",
+    "postcss": "^8.4.24",
+    "tailwindcss": "^3.4.17"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ]
+}

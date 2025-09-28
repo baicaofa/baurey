@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tailwind Test</title>
+</head>
+<body>
+    <!-- 测试 TailwindCSS 类检测 -->
+    <div class="hero-section relative min-h-screen flex items-center">
+        <div class="hero-background absolute inset-0 z-0">
+            <div class="hero-image w-full h-full bg-cover bg-center bg-no-repeat">
+                <div class="absolute inset-0 bg-black bg-opacity-30"></div>
+            </div>
+        </div>
+        
+        <div class="hero-content relative z-10 container mx-auto px-4">
+            <div class="max-w-2xl">
+                <h1 class="hero-title text-5xl md:text-6xl font-bold text-white mb-6 leading-tight">
+                    Modern Comfort Meets Natural Elegance
+                </h1>
+                <p class="hero-subtitle text-xl text-white mb-8 leading-relaxed">
+                    Discover our iconic Togo Chair and handcrafted Rattan Collection
+                </p>
+                <div class="hero-actions">
+                    <a href="#" class="btn-primary inline-block text-lg px-8 py-4">
+                        Shop Now
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 产品系列测试 -->
+    <section class="signature-collections py-16 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="section-title text-4xl font-bold text-gray-900 mb-4">
+                    Our Signature Collections
+                </h2>
+            </div>
+            
+            <div class="collections-grid grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="collection-card product-card group cursor-pointer">
+                    <div class="collection-image relative overflow-hidden">
+                        <img src="#" alt="Togo Chair" class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-300">
+                        <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-20 transition-all duration-300"></div>
+                    </div>
+                    <div class="collection-content p-6">
+                        <h3 class="collection-title text-xl font-semibold text-gray-900 mb-2">
+                            Togo Chair
+                        </h3>
+                        <p class="collection-description text-gray-600 mb-4">
+                            Modern leather sofa with French design inspiration
+                        </p>
+                        <div class="collection-price text-2xl font-bold text-baurey-primary mb-4">
+                            $1,299
+                        </div>
+                        <div class="collection-arrow text-gray-400 group-hover:text-baurey-primary transition-colors duration-200">
+                            →
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 客户评价测试 -->
+    <section class="customer-testimonials py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="section-title text-4xl font-bold text-gray-900 mb-4">
+                    What Our Customers Say
+                </h2>
+            </div>
+            
+            <div class="testimonials-wrapper max-w-4xl mx-auto">
+                <div class="testimonial-card bg-gray-50 rounded-lg p-8 text-center">
+                    <div class="testimonial-avatar w-16 h-16 bg-baurey-primary rounded-full flex items-center justify-center mx-auto mb-4">
+                        <span class="text-2xl font-bold text-gray-900">M</span>
+                    </div>
+                    <div class="testimonial-rating text-yellow-400 text-xl mb-4">
+                        ★★★★★
+                    </div>
+                    <h4 class="testimonial-author text-lg font-semibold text-gray-900 mb-2">
+                        Michael T.
+                    </h4>
+                    <blockquote class="testimonial-text text-gray-600 text-lg leading-relaxed">
+                        "I love the eco-friendly aspect of the Rattan Chair series."
+                    </blockquote>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 邮件订阅测试 -->
+    <section class="newsletter-section py-16 bg-gray-900 text-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-2xl mx-auto text-center">
+                <h2 class="newsletter-title text-3xl font-bold mb-4">
+                    Stay Updated
+                </h2>
+                <p class="newsletter-description text-gray-300 mb-8">
+                    Subscribe to our newsletter for exclusive offers
+                </p>
+                
+                <form class="newsletter-form flex flex-col sm:flex-row gap-4 max-w-md mx-auto">
+                    <input type="email" 
+                           name="newsletter_email" 
+                           placeholder="Enter your email address"
+                           class="flex-1 px-4 py-3 rounded-lg text-gray-900 focus:ring-2 focus:ring-baurey-primary focus:outline-none">
+                    <button type="submit" 
+                            class="btn-secondary px-6 py-3 rounded-lg font-medium">
+                        Subscribe
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
